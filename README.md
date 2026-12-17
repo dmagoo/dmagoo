@@ -1,10 +1,3 @@
-# GitHub profile README - paste into github.com/dmagoo/dmagoo/README.md
-
-> Create a public repo named exactly `dmagoo` (same as username) on GitHub;
-> its README renders on your profile page. Edit to taste, then paste.
-
----
-
 # Hi, I'm Dave
 
 I build software and the machines it talks to. 20+ years professional,
