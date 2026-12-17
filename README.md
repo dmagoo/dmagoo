@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Dave
 
-<!--
-**dmagoo/dmagoo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build software and the machines it talks to. 20+ years professional,
+mostly full-stack web platforms; lately also directing AI coding agents
+to ship production code under a written steering method.
 
-Here are some ideas to get you started:
+**Things I'm proud of:**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [py-enigma](https://github.com/dmagoo/py-enigma) - a historically accurate
+  Enigma cipher machine simulator: full electromechanical signal path, rotors,
+  plugboard, reflector. CLI + interactive TUI + library.
+- [py-imagelab](https://github.com/dmagoo/py-imagelab) - genetic-algorithm
+  image evolution with a multiprocessing worker pool and perceptual color
+  scoring.
+- [Magnetrone](https://github.com/dmagoo/Magnetrone) - a motorized MIDI
+  sequencer: custom PCB, Teensy 4.1, rotating platter with Hall-effect
+  sensors, 8-voice synth.
+
+**Elsewhere:** [LinkedIn](https://www.linkedin.com/in/dave-macgugan-97ab701) |
+[dave@macgugan.net](mailto:dave@macgugan.net)
+
+I also maintain a pile of older tools (laser-cutting STL conversion, OpenSCAD
+utilities, a Lost Cities card game). They're here for the archaeology value.
